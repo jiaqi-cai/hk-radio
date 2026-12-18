@@ -1,0 +1,28 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local build logs, APKs and screenshots
+build.log
+*.apk
+*.png
+!app/src/main/res/**/*.png
+
+# Local model cache (models are downloaded on device at runtime)
+models-cache/
+
+# Signing and local binaries
+*.jks
+*.keystore
+app/libs/
+
+# OS
+.DS_Store
