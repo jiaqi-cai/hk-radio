@@ -1,0 +1,80 @@
+{
+  "provider": "deepseek_flash_correction",
+  "model": "deepseek-flash",
+  "clip": "rthk1_120s",
+  "mode": "flash_text_correction_on_local_sensevoice_streaming",
+  "raw_text": "其實可以令到佢哋做得更好、更快，同埋賣個客又能夠用 AI competitor，或者又能夠用 AI，咁我哋點解仲要收你錢？我哋有咩價值咧？咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺咁樣喺個流程裏面去將我哋叫 test asset knowledge on 呢啲 in your head 嘅 knowledge 嘅 knowledge，我喺要留低，咁丟咗佢哋啲 knowledge 喺度，呢個而家我覺得係大部分嘅公司仲未 break frood d 嗯 FIDA 嘅分向咧，令到我諗，嗱，如果有一間公司去請 FOREDA 啦，就係咦，以一個首席數碼官啦，佢令我諗起咧我間 GREAM ROOM，我去過唔同年代 GYM，初初咧就係你手勢可能要入去啦，跟住就進化到嘟卡啦，最近呢係間呢係人面識別嘅，嗯，咁如果一個首席數碼官係咪就係由個嘟卡變人面識別入去，去推動呢件事，就希望呢咧 collect 到個客嘅 data，即首席數碼官就係話觀就係當中嘅推動呢個改變嘅樣嘢啊。你頭先描述樣嘢呢係我哋成個 digital transformation 嘅人嘅一個部分，佢可能係一個表面俾人接觸到部分，我應該講三樣嘢啦，D 住台式就係由紙仔變成數詞，係呢個係第一步；第二步咧我哋叫做你絕 DIITAL LICEATION 咧，譬如話你而家又 social media 啦，你成個社會誒會大家連阿媽啊或者啊阿婆啊都會識得去用個 QR CO SCAN 嘅，咁呢個係個 digitization eation，但係 transformation 咧就係究竟你間、你呢間公司點樣做生意先，嗯，嗯哦其實係個 business modl model 要改變，係要用 digital 嘅住圖嘅方法去做生意，即係做咗呢啲、做呢啲嘅行為之後會產生到個商業價值咧，R 個 R O I 咧，呢個就係你所做緊嘅嘢係、係咦，轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值，佢嘅成功案例係點呢？啦，轉頭翻嚟繼續職場發揮。",
+  "normalized_text": "其實可以令到佢哋做得更好、更快，同埋賣個客又能夠用 AI competitor，或者又能夠用 AI，咁我哋點解仲要收你錢？我哋有咩價值咧？咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺咁樣喺個流程裏面去將我哋叫 test asset knowledge on 呢啲 in your head 嘅 knowledge 嘅 knowledge，我喺要留低，咁丟咗佢哋啲 knowledge 喺度，呢個而家我覺得係大部分嘅公司仲未 break frood d 嗯 FIDA 嘅分向咧，令到我諗，嗱，如果有一間公司去請 FOREDA 啦，就係咦，以一個首席數碼官啦，佢令我諗起咧我間 GREAM ROOM，我去過唔同年代 GYM，初初咧就係你手勢可能要入去啦，跟住就進化到嘟卡啦，最近呢係間呢係人面識別嘅，嗯，咁如果一個首席數碼官係咪就係由個嘟卡變人面識別入去，去推動呢件事，就希望呢咧 collect 到個客嘅 data，即首席數碼官就係話觀就係當中嘅推動呢個改變嘅樣嘢啊。你頭先描述樣嘢呢係我哋成個 digital transformation 嘅人嘅一個部分，佢可能係一個表面俾人接觸到部分，我應該講三樣嘢啦，D 住台式就係由紙仔變成數詞，係呢個係第一步；第二步咧我哋叫做你絕 DIITAL LICEATION 咧，譬如話你而家又 social media 啦，你成個社會誒會大家連阿媽啊或者啊阿婆啊都會識得去用個 QR CO SCAN 嘅，咁呢個係個 digitization eation，但係 transformation 咧就係究竟你間、你呢間公司點樣做生意先，嗯，嗯哦其實係個 business modl model 要改變，係要用 digital 嘅住圖嘅方法去做生意，即係做咗呢啲、做呢啲嘅行為之後會產生到個商業價值咧，R 個 R O I 咧，呢個就係你所做緊嘅嘢係、係咦，轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值，佢嘅成功案例係點呢？啦，轉頭翻嚟繼續職場發揮。",
+  "segments": [
+    {
+      "index": 0,
+      "kind": "post_correction",
+      "request_s": 3.314,
+      "base_provider": "local_sensevoice_streaming",
+      "base_text": "其實可以令到佢哋做得更好更快同埋 賣個客又能夠用 A I COMPETITOR OR 又能夠用 A I 咁我哋 哋點解仲要收你錢 我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一 個員工嘅腦裏面點樣喺 咁樣喺個流程裏面去將我哋叫 TEST ASET KNOWLEDGE OND呢啲 IN YOUR HEAD嘅 KNOWLEDGE 嘅NWLEDGE 我喺要留低咁丟咗佢哋啲 KNOWLEDGE 喺度 呢個而家我覺得系 大部分嘅公司仲未 BREAK FROOD D嗯 FIDA 嘅分向咧令到我諗 嗱如果有一間公司 去請 FOREDA 啦就係咦 以一個首席數碼官啦 佢令我諗起咧我間 GREAM ROOM 我去過唔同年代 GYM 初初咧就係你手勢可能要入去啦 跟住就進化到嘟卡啦最近呢系 間呢系人面識別嘅 嗯咁如果一個首席數碼官系咪就係 由個嘟卡變人面識別入 去去推動呢件事就希望呢 咧LLECT 到個客嘅 DATA 即首席數碼官就係 話觀就係當中嘅推動呢個改變嘅樣嘢啊 你頭先描述樣嘢呢系我哋 成個 DIGITAL TRANSFORMATION 嘅 人嘅一個部分佢可能系一個表面俾人 接觸到部分我應該講三樣嘢啦 D住台式就係由紙仔 變成數詞系呢個系第一 步第二步咧我哋叫做你絕 DIITAL LICEATION 咧譬如話你而家 又 SOCIAL MEDIA 啦你成個社會 誒會大家連阿媽啊或者啊 阿婆啊都會識得去用個 Q R CO SCAN 嘅咁呢個繫個 DIGITIZATION EATION 但系 TRANSFORMATION 咧就係究竟你間 你呢間公司點樣做生意先嗯 嗯哦其實繫個 BUSINESS MODL MODEL 要改變系要用 DIGITAL嘅 住圖嘅方法去做生意即系做咗呢啲 做呢啲嘅行為之後會產生到個商業價值咧 R 個 R O I 咧呢個就係你所做緊嘅嘢系 系咦轉頭翻嚟咧我哋就會請 FRIDA 公開 究竟做咗呢啲嘢之後 點樣產生商業價值佢嘅成功案例系點呢 啦轉頭翻嚟繼續職場發揮",
+      "text": "其實可以令到佢哋做得更好、更快，同埋賣個客又能夠用 AI competitor，或者又能夠用 AI，咁我哋點解仲要收你錢？我哋有咩價值咧？咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺咁樣喺個流程裏面去將我哋叫 test asset knowledge on 呢啲 in your head 嘅 knowledge 嘅 knowledge，我喺要留低，咁丟咗佢哋啲 knowledge 喺度，呢個而家我覺得係大部分嘅公司仲未 break frood d 嗯 FIDA 嘅分向咧，令到我諗，嗱，如果有一間公司去請 FOREDA 啦，就係咦，以一個首席數碼官啦，佢令我諗起咧我間 GREAM ROOM，我去過唔同年代 GYM，初初咧就係你手勢可能要入去啦，跟住就進化到嘟卡啦，最近呢係間呢係人面識別嘅，嗯，咁如果一個首席數碼官係咪就係由個嘟卡變人面識別入去，去推動呢件事，就希望呢咧 collect 到個客嘅 data，即首席數碼官就係話觀就係當中嘅推動呢個改變嘅樣嘢啊。你頭先描述樣嘢呢係我哋成個 digital transformation 嘅人嘅一個部分，佢可能係一個表面俾人接觸到部分，我應該講三樣嘢啦，D 住台式就係由紙仔變成數詞，係呢個係第一步；第二步咧我哋叫做你絕 DIITAL LICEATION 咧，譬如話你而家又 social media 啦，你成個社會誒會大家連阿媽啊或者啊阿婆啊都會識得去用個 QR CO SCAN 嘅，咁呢個係個 digitization eation，但係 transformation 咧就係究竟你間、你呢間公司點樣做生意先，嗯，嗯哦其實係個 business modl model 要改變，係要用 digital 嘅住圖嘅方法去做生意，即係做咗呢啲、做呢啲嘅行為之後會產生到個商業價值咧，R 個 R O I 咧，呢個就係你所做緊嘅嘢係、係咦，轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值，佢嘅成功案例係點呢？啦，轉頭翻嚟繼續職場發揮。"
+    }
+  ],
+  "latency": {
+    "request_s": 3.314,
+    "note": "Text-only post-correction: applied after the SenseVoice transcript exists. Add this request time to the base transcript's final latency for end-to-end delay. In this test the whole 120 s transcript is corrected in one call, so live use would be per-utterance."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "base_provider": "local_sensevoice_streaming",
+    "prompt_tokens": 781,
+    "completion_tokens": 590,
+    "total_tokens": 1371,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 781,
+    "cost_cny_idle": 0.003141,
+    "cost_cny_peak": 0.006282,
+    "per_hour_note": "Token-billed per transcript, not per audio hour."
+  },
+  "raw_response": {
+    "status": 200,
+    "response": {
+      "id": "80fb5ce7-3e09-47df-9dce-a75a3495fbfd",
+      "object": "chat.completion",
+      "created": 1797666461,
+      "model": "deepseek-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "其實可以令到佢哋做得更好、更快，同埋賣個客又能夠用 AI competitor，或者又能夠用 AI，咁我哋點解仲要收你錢？我哋有咩價值咧？咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺咁樣喺個流程裏面去將我哋叫 test asset knowledge on 呢啲 in your head 嘅 knowledge 嘅 knowledge，我喺要留低，咁丟咗佢哋啲 knowledge 喺度，呢個而家我覺得係大部分嘅公司仲未 break frood d 嗯 FIDA 嘅分向咧，令到我諗，嗱，如果有一間公司去請 FOREDA 啦，就係咦，以一個首席數碼官啦，佢令我諗起咧我間 GREAM ROOM，我去過唔同年代 GYM，初初咧就係你手勢可能要入去啦，跟住就進化到嘟卡啦，最近呢係間呢係人面識別嘅，嗯，咁如果一個首席數碼官係咪就係由個嘟卡變人面識別入去，去推動呢件事，就希望呢咧 collect 到個客嘅 data，即首席數碼官就係話觀就係當中嘅推動呢個改變嘅樣嘢啊。你頭先描述樣嘢呢係我哋成個 digital transformation 嘅人嘅一個部分，佢可能係一個表面俾人接觸到部分，我應該講三樣嘢啦，D 住台式就係由紙仔變成數詞，係呢個係第一步；第二步咧我哋叫做你絕 DIITAL LICEATION 咧，譬如話你而家又 social media 啦，你成個社會誒會大家連阿媽啊或者啊阿婆啊都會識得去用個 QR CO SCAN 嘅，咁呢個係個 digitization eation，但係 transformation 咧就係究竟你間、你呢間公司點樣做生意先，嗯，嗯哦其實係個 business modl model 要改變，係要用 digital 嘅住圖嘅方法去做生意，即係做咗呢啲、做呢啲嘅行為之後會產生到個商業價值咧，R 個 R O I 咧，呢個就係你所做緊嘅嘢係、係咦，轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值，佢嘅成功案例係點呢？啦，轉頭翻嚟繼續職場發揮。"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 781,
+        "completion_tokens": 590,
+        "total_tokens": 1371,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 781
+      },
+      "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "base_text": "其實可以令到佢哋做得更好更快同埋 賣個客又能夠用 A I COMPETITOR OR 又能夠用 A I 咁我哋 哋點解仲要收你錢 我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一 個員工嘅腦裏面點樣喺 咁樣喺個流程裏面去將我哋叫 TEST ASET KNOWLEDGE OND呢啲 IN YOUR HEAD嘅 KNOWLEDGE 嘅NWLEDGE 我喺要留低咁丟咗佢哋啲 KNOWLEDGE 喺度 呢個而家我覺得系 大部分嘅公司仲未 BREAK FROOD D嗯 FIDA 嘅分向咧令到我諗 嗱如果有一間公司 去請 FOREDA 啦就係咦 以一個首席數碼官啦 佢令我諗起咧我間 GREAM ROOM 我去過唔同年代 GYM 初初咧就係你手勢可能要入去啦 跟住就進化到嘟卡啦最近呢系 間呢系人面識別嘅 嗯咁如果一個首席數碼官系咪就係 由個嘟卡變人面識別入 去去推動呢件事就希望呢 咧LLECT 到個客嘅 DATA 即首席數碼官就係 話觀就係當中嘅推動呢個改變嘅樣嘢啊 你頭先描述樣嘢呢系我哋 成個 DIGITAL TRANSFORMATION 嘅 人嘅一個部分佢可能系一個表面俾人 接觸到部分我應該講三樣嘢啦 D住台式就係由紙仔 變成數詞系呢個系第一 步第二步咧我哋叫做你絕 DIITAL LICEATION 咧譬如話你而家 又 SOCIAL MEDIA 啦你成個社會 誒會大家連阿媽啊或者啊 阿婆啊都會識得去用個 Q R CO SCAN 嘅咁呢個繫個 DIGITIZATION EATION 但系 TRANSFORMATION 咧就係究竟你間 你呢間公司點樣做生意先嗯 嗯哦其實繫個 BUSINESS MODL MODEL 要改變系要用 DIGITAL嘅 住圖嘅方法去做生意即系做咗呢啲 做呢啲嘅行為之後會產生到個商業價值咧 R 個 R O I 咧呢個就係你所做緊嘅嘢系 系咦轉頭翻嚟咧我哋就會請 FRIDA 公開 究竟做咗呢啲嘢之後 點樣產生商業價值佢嘅成功案例系點呢 啦轉頭翻嚟繼續職場發揮",
+    "model": "deepseek-flash",
+    "thinking": "disabled"
+  },
+  "error": null,
+  "provider_id": "deepseek_flash_correction",
+  "registry_model_ids": [
+    "deepseek-flash"
+  ],
+  "run_at_utc": "2026-12-19T07:47:44.164286+00:00",
+  "wall_s": 3.322,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/rthk1_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "provider": "sensevoice_20s",
+  "model": "sensevoice-small-yue-int8-2025-09-09",
+  "clip": "talkonly_120s",
+  "mode": "fixed_chunk_20s",
+  "raw_text": "可能都有啲道理又去翻去去諗下咁又有自己嘅有自己嘅判斷咯咁佢唔唔需要因為呢個系嚟自某一個人你要掰Y 曬個嘢嘅咁可能裏邊有啲邏輯系啱有啲邏輯你都覺得唔妥嘅啊呢個冇問題嘅咁同埋我諗我諗誒 每一件事呢其實每一個人睇嘅角度呢分享呢繫有益處嘅因為一定唔同啊冇人會諗嘢一模一樣所以雖然你最後可能你的決定都系一樣嘅但系你原來個思路系咁樣唔同嘅誒我諗我做網台都希望系即系多啲呢啲嘢發揮出嚟因為如果你話主流 咧其實都系不停 COPY 一啲好好既定嘅嘢啫嘛但系原來其實每一個既定嘅決定後邊嘅嘅諗法會有唔同嘅咁呢個系需要時間嘅嗯系需要有人肯即系撩出嚟講嘅即系你冇冇話當話題先啦即系起碼你 誒一個 STAING POINT 去睇件事嗯即繫有件事先有得睇噶嘛系咁同埋你我又我如果唔系阿希望有個 CASE 咧我就唔我我求誒誒節目開場啊方長文我我都話我就唔能夠 COMMENT 佢關係啲嘢因為其實佢嘅資料我我唔我唔覺得 多到我可以多嘴啊不過呢我喺度想講就係佢已經證明咗一樣嘢就係如果你有個誒另外一個性取向你可能都逼於無奈喺呢個而家嘅社會架構底下呢你結婚生仔可能系作為對譬如誒親人嘅一啲交代或者你要 可能啲甚至乎系掩飾身份咁就家庭而家而家出現咗一個矛盾啦咁但系咧如果我哋玩轉有一個開放啲嘅社會即系大家對呢啲嘢唔系咁緊張冇咁多偏見或者唔會俾人指手指手畫腳系誒好似俾 R咁講誒標籤一啲",
+  "normalized_text": "可能都有啲道理又去翻去去諗下咁又有自己嘅有自己嘅判斷咯咁佢唔唔需要因為呢個系嚟自某一個人你要掰Y 曬個嘢嘅咁可能裏邊有啲邏輯系啱有啲邏輯你都覺得唔妥嘅啊呢個冇問題嘅咁同埋我諗我諗誒 每一件事呢其實每一個人睇嘅角度呢分享呢繫有益處嘅因為一定唔同啊冇人會諗嘢一模一樣所以雖然你最後可能你的決定都系一樣嘅但系你原來個思路系咁樣唔同嘅誒我諗我做網台都希望系即系多啲呢啲嘢發揮出嚟因為如果你話主流 咧其實都系不停 COPY 一啲好好既定嘅嘢啫嘛但系原來其實每一個既定嘅決定後邊嘅嘅諗法會有唔同嘅咁呢個系需要時間嘅嗯系需要有人肯即系撩出嚟講嘅即系你冇冇話當話題先啦即系起碼你 誒一個 STAING POINT 去睇件事嗯即繫有件事先有得睇噶嘛系咁同埋你我又我如果唔系阿希望有個 CASE 咧我就唔我我求誒誒節目開場啊方長文我我都話我就唔能夠 COMMENT 佢關係啲嘢因為其實佢嘅資料我我唔我唔覺得 多到我可以多嘴啊不過呢我喺度想講就係佢已經證明咗一樣嘢就係如果你有個誒另外一個性取向你可能都逼於無奈喺呢個而家嘅社會架構底下呢你結婚生仔可能系作為對譬如誒親人嘅一啲交代或者你要 可能啲甚至乎系掩飾身份咁就家庭而家而家出現咗一個矛盾啦咁但系咧如果我哋玩轉有一個開放啲嘅社會即系大家對呢啲嘢唔系咁緊張冇咁多偏見或者唔會俾人指手指手畫腳系誒好似俾 R咁講誒標籤一啲",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.0,
+      "end_s": 20.0,
+      "audio_s": 20.0,
+      "decode_ms": 237.4,
+      "final_latency_after_window_end_s": 0.237,
+      "end_to_end_latency_s": 20.237,
+      "text": "可能都有啲道理又去翻去去諗下咁又有自己嘅有自己嘅判斷咯咁佢唔唔需要因為呢個系嚟自某一個人你要掰Y 曬個嘢嘅咁可能裏邊有啲邏輯系啱有啲邏輯你都覺得唔妥嘅啊呢個冇問題嘅咁同埋我諗我諗誒"
+    },
+    {
+      "index": 1,
+      "start_s": 20.0,
+      "end_s": 40.0,
+      "audio_s": 20.0,
+      "decode_ms": 234.9,
+      "final_latency_after_window_end_s": 0.235,
+      "end_to_end_latency_s": 20.235,
+      "text": "每一件事呢其實每一個人睇嘅角度呢分享呢繫有益處嘅因為一定唔同啊冇人會諗嘢一模一樣所以雖然你最後可能你的決定都系一樣嘅但系你原來個思路系咁樣唔同嘅誒我諗我做網台都希望系即系多啲呢啲嘢發揮出嚟因為如果你話主流"
+    },
+    {
+      "index": 2,
+      "start_s": 40.0,
+      "end_s": 60.0,
+      "audio_s": 20.0,
+      "decode_ms": 252.9,
+      "final_latency_after_window_end_s": 0.253,
+      "end_to_end_latency_s": 20.253,
+      "text": "咧其實都系不停 COPY 一啲好好既定嘅嘢啫嘛但系原來其實每一個既定嘅決定後邊嘅嘅諗法會有唔同嘅咁呢個系需要時間嘅嗯系需要有人肯即系撩出嚟講嘅即系你冇冇話當話題先啦即系起碼你"
+    },
+    {
+      "index": 3,
+      "start_s": 60.0,
+      "end_s": 80.0,
+      "audio_s": 20.0,
+      "decode_ms": 228.4,
+      "final_latency_after_window_end_s": 0.228,
+      "end_to_end_latency_s": 20.228,
+      "text": "誒一個 STAING POINT 去睇件事嗯即繫有件事先有得睇噶嘛系咁同埋你我又我如果唔系阿希望有個 CASE 咧我就唔我我求誒誒節目開場啊方長文我我都話我就唔能夠 COMMENT 佢關係啲嘢因為其實佢嘅資料我我唔我唔覺得"
+    },
+    {
+      "index": 4,
+      "start_s": 80.0,
+      "end_s": 100.0,
+      "audio_s": 20.0,
+      "decode_ms": 229.7,
+      "final_latency_after_window_end_s": 0.23,
+      "end_to_end_latency_s": 20.23,
+      "text": "多到我可以多嘴啊不過呢我喺度想講就係佢已經證明咗一樣嘢就係如果你有個誒另外一個性取向你可能都逼於無奈喺呢個而家嘅社會架構底下呢你結婚生仔可能系作為對譬如誒親人嘅一啲交代或者你要"
+    },
+    {
+      "index": 5,
+      "start_s": 100.0,
+      "end_s": 120.0,
+      "audio_s": 20.0,
+      "decode_ms": 229.9,
+      "final_latency_after_window_end_s": 0.23,
+      "end_to_end_latency_s": 20.23,
+      "text": "可能啲甚至乎系掩飾身份咁就家庭而家而家出現咗一個矛盾啦咁但系咧如果我哋玩轉有一個開放啲嘅社會即系大家對呢啲嘢唔系咁緊張冇咁多偏見或者唔會俾人指手指手畫腳系誒好似俾 R咁講誒標籤一啲"
+    }
+  ],
+  "latency": {
+    "init_s": 0.38,
+    "decode_total_ms": 1413.2,
+    "wall_total_s": 1.79,
+    "rtf_decode": 0.0118,
+    "audio_s": 120.0,
+    "per_segment_decode_ms": [
+      237.4,
+      234.9,
+      252.9,
+      228.4,
+      229.7,
+      229.9
+    ],
+    "per_segment_end_to_end_s": [
+      20.237,
+      20.235,
+      20.253,
+      20.228,
+      20.23,
+      20.23
+    ],
+    "end_to_end_note": "Fixed window: latency from window start = window length + decode time."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "chunks": 6,
+    "segment_seconds": 20.0
+  },
+  "raw_response": {
+    "host_cpu": "arm64",
+    "note": "Offline fixed-window decoding; no VAD. Fixed window adds the full window length to caption delay."
+  },
+  "error": null,
+  "provider_id": "sensevoice_20s",
+  "registry_model_ids": [
+    "sensevoice-small-yue-int8 (2025-09-09)"
+  ],
+  "run_at_utc": "2026-12-19T07:41:29.374215+00:00",
+  "wall_s": 1.812,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/talkonly_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

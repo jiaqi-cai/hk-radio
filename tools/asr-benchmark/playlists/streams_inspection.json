@@ -1,0 +1,221 @@
+{
+  "rthk1": {
+    "url": "https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8",
+    "is_master": false,
+    "variants": [],
+    "extinf_count": 3,
+    "extinf_values": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "target_duration": 10.0,
+    "media_sequence": 1797471870,
+    "program_date_time_first": "2026-12-19T15:30:24.933+0800",
+    "program_date_time_last": "2026-12-19T15:30:44.933+0800",
+    "playlist_type": null,
+    "endlist": false,
+    "source_url": "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8",
+    "final_url": "https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8",
+    "chain": [
+      {
+        "url": "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8"
+      },
+      {
+        "url": "https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8"
+      }
+    ],
+    "is_hls": true,
+    "live_window_s": 30.0,
+    "min_segment_s": 10.0,
+    "max_segment_s": 10.0,
+    "is_live": true,
+    "inspection_time_utc": "2026-12-19T07:31:05.447370+00:00",
+    "seekable_window_note": "Playlist lists live segments without EXT-X-ENDLIST; available window is bounded by the media playlist size and server retention (typically ~3-10 segments). Client-side delay must come from buffering received audio, not server DVR."
+  },
+  "rthk3": {
+    "url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8",
+    "is_master": false,
+    "variants": [],
+    "extinf_count": 3,
+    "extinf_values": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "target_duration": 10.0,
+    "media_sequence": 1797469543,
+    "program_date_time_first": "2026-12-19T15:30:28.832+0800",
+    "program_date_time_last": "2026-12-19T15:30:48.832+0800",
+    "playlist_type": null,
+    "endlist": false,
+    "source_url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8",
+    "final_url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8",
+    "chain": [
+      {
+        "url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8"
+      },
+      {
+        "url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8"
+      }
+    ],
+    "is_hls": true,
+    "live_window_s": 30.0,
+    "min_segment_s": 10.0,
+    "max_segment_s": 10.0,
+    "is_live": true,
+    "inspection_time_utc": "2026-12-19T07:31:07.335106+00:00",
+    "seekable_window_note": "Playlist lists live segments without EXT-X-ENDLIST; available window is bounded by the media playlist size and server retention (typically ~3-10 segments). Client-side delay must come from buffering received audio, not server DVR."
+  },
+  "rthk4": {
+    "url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8",
+    "is_master": false,
+    "variants": [],
+    "extinf_count": 3,
+    "extinf_values": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "target_duration": 10.0,
+    "media_sequence": 1797469546,
+    "program_date_time_first": "2026-12-19T15:30:31.212+0800",
+    "program_date_time_last": "2026-12-19T15:30:51.212+0800",
+    "playlist_type": null,
+    "endlist": false,
+    "source_url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8",
+    "final_url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8",
+    "chain": [
+      {
+        "url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8"
+      },
+      {
+        "url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8"
+      }
+    ],
+    "is_hls": true,
+    "live_window_s": 30.0,
+    "min_segment_s": 10.0,
+    "max_segment_s": 10.0,
+    "is_live": true,
+    "inspection_time_utc": "2026-12-19T07:31:09.635775+00:00",
+    "seekable_window_note": "Playlist lists live segments without EXT-X-ENDLIST; available window is bounded by the media playlist size and server retention (typically ~3-10 segments). Client-side delay must come from buffering received audio, not server DVR."
+  },
+  "rthk5": {
+    "url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8",
+    "is_master": false,
+    "variants": [],
+    "extinf_count": 3,
+    "extinf_values": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "target_duration": 10.0,
+    "media_sequence": 1797469542,
+    "program_date_time_first": "2026-12-19T15:30:36.328+0800",
+    "program_date_time_last": "2026-12-19T15:30:56.328+0800",
+    "playlist_type": null,
+    "endlist": false,
+    "source_url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8",
+    "final_url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8",
+    "chain": [
+      {
+        "url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8"
+      },
+      {
+        "url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8",
+        "status": 200,
+        "final_url": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8"
+      }
+    ],
+    "is_hls": true,
+    "live_window_s": 30.0,
+    "min_segment_s": 10.0,
+    "max_segment_s": 10.0,
+    "is_live": true,
+    "inspection_time_utc": "2026-12-19T07:31:11.458237+00:00",
+    "seekable_window_note": "Playlist lists live segments without EXT-X-ENDLIST; available window is bounded by the media playlist size and server retention (typically ~3-10 segments). Client-side delay must come from buffering received audio, not server DVR."
+  },
+  "talkonly": {
+    "url": "https://live.talkonly.net:8443/talkonly.mp3",
+    "is_hls": false,
+    "ffprobe": {
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "24000",
+          "channels": 2,
+          "bit_rate": "64000"
+        }
+      ],
+      "format": {
+        "format_name": "mp3",
+        "bit_rate": "64000"
+      }
+    },
+    "stderr": "",
+    "inspection_time_utc": "2026-12-19T07:32:10.689251+00:00",
+    "probe_http_status": 200,
+    "continuous_live_note": "Continuous MP3/AAC live stream (Icecast/Shoutcast): server exposes only current audio; no arbitrary seek into past/future. Fixed playback delay requires client-side buffering."
+  },
+  "voa_english": {
+    "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist_1080.m3u8",
+    "is_master": false,
+    "variants": [],
+    "extinf_count": 10,
+    "extinf_values": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "target_duration": 10.0,
+    "media_sequence": 984205,
+    "program_date_time_first": null,
+    "program_date_time_last": null,
+    "playlist_type": null,
+    "endlist": false,
+    "source_url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
+    "final_url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist_1080.m3u8",
+    "chain": [
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8",
+        "status": 200,
+        "final_url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8"
+      },
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist_1080.m3u8",
+        "status": 200,
+        "final_url": "https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist_1080.m3u8"
+      }
+    ],
+    "is_hls": true,
+    "live_window_s": 100.0,
+    "min_segment_s": 10.0,
+    "max_segment_s": 10.0,
+    "is_live": true,
+    "inspection_time_utc": "2026-12-19T07:32:14.175782+00:00",
+    "seekable_window_note": "Playlist lists live segments without EXT-X-ENDLIST; available window is bounded by the media playlist size and server retention (typically ~3-10 segments). Client-side delay must come from buffering received audio, not server DVR."
+  }
+}

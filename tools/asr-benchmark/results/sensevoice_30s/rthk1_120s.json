@@ -1,0 +1,91 @@
+{
+  "provider": "sensevoice_30s",
+  "model": "sensevoice-small-yue-int8-2025-09-09",
+  "clip": "rthk1_120s",
+  "mode": "fixed_chunk_30s",
+  "raw_text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETOR 又能夠用 A I 咁我哋點解仲要收你錢我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEGE 呢啲 IN YOUR HEAD嘅 KNOWLEDGE 去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系大部分嘅公司仲未 BREAK FHROUD 到嗯 FDA 嘅分向咧令到我諗嗱如果 有一間公司去請 FOEDA 啦就係以一個首席數碼官啦佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GYM 初初咧就係你手細可能要入去啦跟住就進化到嘟 CAR 啦最近呢系人面識別嘅嗯咁如果一個首席數碼官系咪就係由個 D卡R 變人面識別入去去推動呢件事就希望呢 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅嘢你頭先描述樣嘢呢系我哋成個 DIGITAL TRASORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢啦 DIGITIZE 就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅嘢咁呢個繫個 DIGITIZATION 但系 TRANSFORMATION 咧就係究竟你呢間公司 點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值呢就咗 R O I 呢呢個就係你所做嘅嘅嘢系咦轉頭翻嚟咧我哋就會請 FIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮",
+  "normalized_text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETOR 又能夠用 A I 咁我哋點解仲要收你錢我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEGE 呢啲 IN YOUR HEAD嘅 KNOWLEDGE 去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系大部分嘅公司仲未 BREAK FHROUD 到嗯 FDA 嘅分向咧令到我諗嗱如果 有一間公司去請 FOEDA 啦就係以一個首席數碼官啦佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GYM 初初咧就係你手細可能要入去啦跟住就進化到嘟 CAR 啦最近呢系人面識別嘅嗯咁如果一個首席數碼官系咪就係由個 D卡R 變人面識別入去去推動呢件事就希望呢 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅嘢你頭先描述樣嘢呢系我哋成個 DIGITAL TRASORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢啦 DIGITIZE 就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅嘢咁呢個繫個 DIGITIZATION 但系 TRANSFORMATION 咧就係究竟你呢間公司 點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值呢就咗 R O I 呢呢個就係你所做嘅嘅嘢系咦轉頭翻嚟咧我哋就會請 FIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.0,
+      "end_s": 30.0,
+      "audio_s": 30.0,
+      "decode_ms": 412.3,
+      "final_latency_after_window_end_s": 0.412,
+      "end_to_end_latency_s": 30.412,
+      "text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETOR 又能夠用 A I 咁我哋點解仲要收你錢我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEGE 呢啲 IN YOUR HEAD嘅 KNOWLEDGE 去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系大部分嘅公司仲未 BREAK FHROUD 到嗯 FDA 嘅分向咧令到我諗嗱如果"
+    },
+    {
+      "index": 1,
+      "start_s": 30.0,
+      "end_s": 60.0,
+      "audio_s": 30.0,
+      "decode_ms": 379.0,
+      "final_latency_after_window_end_s": 0.379,
+      "end_to_end_latency_s": 30.379,
+      "text": "有一間公司去請 FOEDA 啦就係以一個首席數碼官啦佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GYM 初初咧就係你手細可能要入去啦跟住就進化到嘟 CAR 啦最近呢系人面識別嘅嗯咁如果一個首席數碼官系咪就係由個 D卡R 變人面識別入去去推動呢件事就希望呢 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅嘢你頭先描述樣嘢呢系我哋成個 DIGITAL"
+    },
+    {
+      "index": 2,
+      "start_s": 60.0,
+      "end_s": 90.0,
+      "audio_s": 30.0,
+      "decode_ms": 374.6,
+      "final_latency_after_window_end_s": 0.375,
+      "end_to_end_latency_s": 30.375,
+      "text": "TRASORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢啦 DIGITIZE 就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅嘢咁呢個繫個 DIGITIZATION 但系 TRANSFORMATION 咧就係究竟你呢間公司"
+    },
+    {
+      "index": 3,
+      "start_s": 90.0,
+      "end_s": 120.0,
+      "audio_s": 30.0,
+      "decode_ms": 410.0,
+      "final_latency_after_window_end_s": 0.41,
+      "end_to_end_latency_s": 30.41,
+      "text": "點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值呢就咗 R O I 呢呢個就係你所做嘅嘅嘢系咦轉頭翻嚟咧我哋就會請 FIDA 公開究竟做咗呢啲嘢之後點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮"
+    }
+  ],
+  "latency": {
+    "init_s": 0.39,
+    "decode_total_ms": 1575.9,
+    "wall_total_s": 1.97,
+    "rtf_decode": 0.0131,
+    "audio_s": 120.0,
+    "per_segment_decode_ms": [
+      412.3,
+      379.0,
+      374.6,
+      410.0
+    ],
+    "per_segment_end_to_end_s": [
+      30.412,
+      30.379,
+      30.375,
+      30.41
+    ],
+    "end_to_end_note": "Fixed window: latency from window start = window length + decode time."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "chunks": 4,
+    "segment_seconds": 30.0
+  },
+  "raw_response": {
+    "host_cpu": "arm64",
+    "note": "Offline fixed-window decoding; no VAD. Fixed window adds the full window length to caption delay."
+  },
+  "error": null,
+  "provider_id": "sensevoice_30s",
+  "registry_model_ids": [
+    "sensevoice-small-yue-int8 (2025-09-09)"
+  ],
+  "run_at_utc": "2026-12-19T07:41:31.496425+00:00",
+  "wall_s": 1.986,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/rthk1_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

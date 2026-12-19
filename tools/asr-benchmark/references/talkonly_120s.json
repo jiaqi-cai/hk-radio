@@ -1,0 +1,9 @@
+{
+  "clip_id": "talkonly_120s",
+  "verified": false,
+  "language": "yue-Hant-HK + en",
+  "source": "Talkonly live capture 2026-12-19 (see captured/talkonly_120s.meta.json)",
+  "text": "",
+  "proper_nouns": [],
+  "note": "Human verification required. Do not paste an AI transcript here as ground truth. Talkonly often has multiple speakers, slang and English code-switching; mark unintelligible audio explicitly (e.g. [unintelligible]) and keep original wording."
+}

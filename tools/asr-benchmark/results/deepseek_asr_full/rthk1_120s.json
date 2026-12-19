@@ -1,0 +1,67 @@
+{
+  "provider": "deepseek_asr_full",
+  "model": "deepseek-asr (/v1/tools/asr)",
+  "clip": "rthk1_120s",
+  "mode": "deepseek_http_full",
+  "raw_text": "其实可以令到佢哋做得更好更快，同埋个客又能够用 AI competitor 又能够用 AI，咁我哋点解仲要收你钱？我哋有咩价值咧？咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫 tacit knowledge 呢啲 in your head 嘅 knowledge 去留低。咁 distill 咗佢哋啲 knowledge 喺度。呢个而家我觉得系大部分嘅公司仲未 break through 到。嗯，Frida 嘅分享咧令到我谂嗱，如果有一间公司去请 Frida 啦，就系依一个首席数码官啦。佢令我谂起咧，我间 gym room 我去过唔同年代嘅 gym，初初咧就系你手写可能要入去啦，跟住就进化到 do 卡啦，最近咧系人面识别嘅。嗯，咁如果一个首席数码官系咪就系由个 do 卡变人面识别入去去推动呢件事？就希望咧 collect 到个客嘅 data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个 digital transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢咧。digitalize就系由纸仔变成数字，系呢个系第一步。第二步咧，我哋叫做digitalization咧。譬如话你而家有social media啦，你成个社会大家连阿妈啊或者阿婆啊都会识得去用个QR code scan嘢咁呢个系个digitalization，但系transformation咧就系究竟你依间公司点样做生意先嗯？哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后，会产生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。",
+  "normalized_text": "其實可以令到佢哋做得更好更快，同埋個客又能夠用 AI competitor 又能夠用 AI，咁我哋點解仲要收你錢？我哋有咩價值咧？咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺個流程裏面去將我哋叫 tacit knowledge 呢啲 in your head 嘅 knowledge 去留低。咁 distill 咗佢哋啲 knowledge 喺度。呢個而家我覺得系大部分嘅公司仲未 break through 到。嗯，Frida 嘅分享咧令到我諗嗱，如果有一間公司去請 Frida 啦，就係依一個首席數碼官啦。佢令我諗起咧，我間 gym room 我去過唔同年代嘅 gym，初初咧就係你手寫可能要入去啦，跟住就進化到 do 卡啦，最近咧系人面識別嘅。嗯，咁如果一個首席數碼官系咪就係由個 do 卡變人面識別入去去推動呢件事？就希望咧 collect 到個客嘅 data，即系首席數碼官就係當中嘅推動呢個改變嘅人嚟啊！你頭先描述嗰樣嘢咧，系我哋成個 digital transformation嘅一個部分，佢可能系一個表面俾人接觸到嘅部分。我應該講三樣嘢咧。digitalize就係由紙仔變成數字，系呢個系第一步。第二步咧，我哋叫做digitalization咧。譬如話你而家有social media啦，你成個社會大家連阿媽啊或者阿婆啊都會識得去用個QR code scan嘢咁呢個繫個digitalization，但系transformation咧就係究竟你依間公司點樣做生意先嗯？哦，其實繫個business model要改變，系要用digital嘅方法去做生意。即系做咗呢啲嘅行為之後，會產生到個商業價值咧，有咗ROI咧，呢個就係你所做緊嘢。系咦？轉頭翻嚟咧，我哋就會請Frida公開究竟做咗呢啲嘢之後點樣產生商業價值，佢嘅成功案例系點咧？轉頭翻嚟繼續職場發揮。",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.0,
+      "end_s": 120.0,
+      "audio_s": 120.0,
+      "request_s": 6.632,
+      "end_to_end_latency_s": 126.632,
+      "request_id": "9847bc2d-e117-457f-9830-f823972962fc",
+      "duration_ms": 120000,
+      "text": "其实可以令到佢哋做得更好更快，同埋个客又能够用 AI competitor 又能够用 AI，咁我哋点解仲要收你钱？我哋有咩价值咧？咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫 tacit knowledge 呢啲 in your head 嘅 knowledge 去留低。咁 distill 咗佢哋啲 knowledge 喺度。呢个而家我觉得系大部分嘅公司仲未 break through 到。嗯，Frida 嘅分享咧令到我谂嗱，如果有一间公司去请 Frida 啦，就系依一个首席数码官啦。佢令我谂起咧，我间 gym room 我去过唔同年代嘅 gym，初初咧就系你手写可能要入去啦，跟住就进化到 do 卡啦，最近咧系人面识别嘅。嗯，咁如果一个首席数码官系咪就系由个 do 卡变人面识别入去去推动呢件事？就希望咧 collect 到个客嘅 data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个 digital transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢咧。digitalize就系由纸仔变成数字，系呢个系第一步。第二步咧，我哋叫做digitalization咧。譬如话你而家有social media啦，你成个社会大家连阿妈啊或者阿婆啊都会识得去用个QR code scan嘢咁呢个系个digitalization，但系transformation咧就系究竟你依间公司点样做生意先嗯？哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后，会产生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。"
+    }
+  ],
+  "latency": {
+    "request_s": [
+      6.632
+    ],
+    "total_s": 6.637,
+    "audio_s": 120.0,
+    "per_chunk_end_to_end_s": [
+      126.632
+    ],
+    "note": "Non-streaming: each request returns only after the full chunk is uploaded. End-to-end latency for a live chunk = chunk collection time + request time. No first-interim latency or partial revisions (API has no streaming)."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "chunks": 1,
+    "requests": 1,
+    "api_duration_ms_total": 120000,
+    "billed_seconds": 120,
+    "cost_cny_promo": 0.013,
+    "cost_cny_list": 0.026,
+    "price_promo_cny_per_hour": 0.39,
+    "price_list_cny_per_hour": 0.78,
+    "cost_per_hour_cny_promo": 0.39
+  },
+  "raw_response": [
+    {
+      "status": 200,
+      "body": {
+        "request_id": "9847bc2d-e117-457f-9830-f823972962fc",
+        "text": "其实可以令到佢哋做得更好更快，同埋个客又能够用 AI competitor 又能够用 AI，咁我哋点解仲要收你钱？我哋有咩价值咧？咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫 tacit knowledge 呢啲 in your head 嘅 knowledge 去留低。咁 distill 咗佢哋啲 knowledge 喺度。呢个而家我觉得系大部分嘅公司仲未 break through 到。嗯，Frida 嘅分享咧令到我谂嗱，如果有一间公司去请 Frida 啦，就系依一个首席数码官啦。佢令我谂起咧，我间 gym room 我去过唔同年代嘅 gym，初初咧就系你手写可能要入去啦，跟住就进化到 do 卡啦，最近咧系人面识别嘅。嗯，咁如果一个首席数码官系咪就系由个 do 卡变人面识别入去去推动呢件事？就希望咧 collect 到个客嘅 data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个 digital transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢咧。digitalize就系由纸仔变成数字，系呢个系第一步。第二步咧，我哋叫做digitalization咧。譬如话你而家有social media啦，你成个社会大家连阿妈啊或者阿婆啊都会识得去用个QR code scan嘢咁呢个系个digitalization，但系transformation咧就系究竟你依间公司点样做生意先嗯？哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后，会产生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。",
+        "duration_ms": 120000
+      },
+      "request_s": 6.632
+    }
+  ],
+  "error": null,
+  "provider_id": "deepseek_asr_full",
+  "registry_model_ids": [
+    "deepseek-asr (POST https://api.deepseek.com/v1/tools/asr)"
+  ],
+  "run_at_utc": "2026-12-19T07:47:35.476778+00:00",
+  "wall_s": 6.648,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/rthk1_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

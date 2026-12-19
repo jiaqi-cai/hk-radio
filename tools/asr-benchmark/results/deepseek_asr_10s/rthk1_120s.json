@@ -1,0 +1,309 @@
+{
+  "provider": "deepseek_asr_10s",
+  "model": "deepseek-asr (/v1/tools/asr)",
+  "clip": "rthk1_120s",
+  "mode": "deepseek_http_chunk10s",
+  "raw_text": "其实可以令到佢哋做得更好更快，同埋个客又能够用AI competitor又能够用AI咁，我哋点解仲要收你钱？我哋有咩价？ 值咧，咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫tacit knowledge呢啲in your head嘅knowledge我去留。 就distilled咗佢哋啲knowledge喺度。呢个而家我觉得系大部分嘅公司仲未breakthrough到。Freida嘅分享咧，令到我谂嗱，如果 有一间公司去请Frida啦，就系依一个首席数码官啦。佢令我谂起咧，我间gym room，我去过唔同年代嘅gym，初初咧就系你手写可能要。 去啦，跟住就进化到do卡啦。最近咧系人面识别嘅，咁如果一个首席数码官系咪就系由个do卡变人面识别入去，去推动？ 呢件事就希望咧，collect到个客嘅data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个digital。 Transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢啦。Digitise咧就系由纸仔变成数字。 系呢个系第一步，第二步咧，我哋叫做digitalisation咧。譬如话你而家有social media啦，你成个社会大家连。 阿媽啊，或者阿婆啊，都會識得去用個QR code scan嘅。咁呢個係個digitisation，但係transformation咧就係究竟你依間公司。 点样做生意先？嗯，哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后会。 生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘅嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业。 价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。",
+  "normalized_text": "其實可以令到佢哋做得更好更快，同埋個客又能夠用AI competitor又能夠用AI咁，我哋點解仲要收你錢？我哋有咩價？ 值咧，咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面，點樣喺個流程裏面去將我哋叫tacit knowledge呢啲in your head嘅knowledge我去留。 就distilled咗佢哋啲knowledge喺度。呢個而家我覺得系大部分嘅公司仲未breakthrough到。Freida嘅分享咧，令到我諗嗱，如果 有一間公司去請Frida啦，就係依一個首席數碼官啦。佢令我諗起咧，我間gym room，我去過唔同年代嘅gym，初初咧就係你手寫可能要。 去啦，跟住就進化到do卡啦。最近咧系人面識別嘅，咁如果一個首席數碼官系咪就係由個do卡變人面識別入去，去推動？ 呢件事就希望咧，collect到個客嘅data，即系首席數碼官就係當中嘅推動呢個改變嘅人嚟啊！你頭先描述嗰樣嘢咧，系我哋成個digital。 Transformation嘅一個部分，佢可能系一個表面俾人接觸到嘅部分。我應該講三樣嘢啦。Digitise咧就係由紙仔變成數字。 系呢個系第一步，第二步咧，我哋叫做digitalisation咧。譬如話你而家有social media啦，你成個社會大家連。 阿媽啊，或者阿婆啊，都會識得去用個QR code scan嘅。咁呢個係個digitisation，但係transformation咧就係究竟你依間公司。 點樣做生意先？嗯，哦，其實繫個business model要改變，系要用digital嘅方法去做生意。即系做咗呢啲嘅行為之後會。 生到個商業價值咧，有咗ROI咧，呢個就係你所做緊嘅嘢。系咦？轉頭翻嚟咧，我哋就會請Frida公開究竟做咗呢啲嘢之後點樣產生商業。 價值，佢嘅成功案例系點咧？轉頭翻嚟繼續職場發揮。",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "audio_s": 10.0,
+      "request_s": 2.234,
+      "end_to_end_latency_s": 12.234,
+      "request_id": "ed2f4c3d-89ba-499d-bbed-fec7f799e757",
+      "duration_ms": 10000,
+      "text": "其实可以令到佢哋做得更好更快，同埋个客又能够用AI competitor又能够用AI咁，我哋点解仲要收你钱？我哋有咩价？"
+    },
+    {
+      "index": 1,
+      "start_s": 10.0,
+      "end_s": 20.0,
+      "audio_s": 10.0,
+      "request_s": 2.354,
+      "end_to_end_latency_s": 12.354,
+      "request_id": "f02209f1-348a-4bb7-b5fa-409f2273a5e9",
+      "duration_ms": 10000,
+      "text": "值咧，咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫tacit knowledge呢啲in your head嘅knowledge我去留。"
+    },
+    {
+      "index": 2,
+      "start_s": 20.0,
+      "end_s": 30.0,
+      "audio_s": 10.0,
+      "request_s": 2.355,
+      "end_to_end_latency_s": 12.355,
+      "request_id": "f5c7ef2b-7e29-492f-b06a-2f162fc6f4bc",
+      "duration_ms": 10000,
+      "text": "就distilled咗佢哋啲knowledge喺度。呢个而家我觉得系大部分嘅公司仲未breakthrough到。Freida嘅分享咧，令到我谂嗱，如果"
+    },
+    {
+      "index": 3,
+      "start_s": 30.0,
+      "end_s": 40.0,
+      "audio_s": 10.0,
+      "request_s": 2.354,
+      "end_to_end_latency_s": 12.354,
+      "request_id": "e7081c06-06b4-42ec-9dc4-bf2f3c540762",
+      "duration_ms": 10000,
+      "text": "有一间公司去请Frida啦，就系依一个首席数码官啦。佢令我谂起咧，我间gym room，我去过唔同年代嘅gym，初初咧就系你手写可能要。"
+    },
+    {
+      "index": 4,
+      "start_s": 40.0,
+      "end_s": 50.0,
+      "audio_s": 10.0,
+      "request_s": 2.354,
+      "end_to_end_latency_s": 12.354,
+      "request_id": "f9550742-4839-4131-a36a-fe7738e0dcf4",
+      "duration_ms": 10000,
+      "text": "去啦，跟住就进化到do卡啦。最近咧系人面识别嘅，咁如果一个首席数码官系咪就系由个do卡变人面识别入去，去推动？"
+    },
+    {
+      "index": 5,
+      "start_s": 50.0,
+      "end_s": 60.0,
+      "audio_s": 10.0,
+      "request_s": 2.261,
+      "end_to_end_latency_s": 12.261,
+      "request_id": "d83b4d19-bb16-4aad-ae61-9e6d8555850d",
+      "duration_ms": 10000,
+      "text": "呢件事就希望咧，collect到个客嘅data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个digital。"
+    },
+    {
+      "index": 6,
+      "start_s": 60.0,
+      "end_s": 70.0,
+      "audio_s": 10.0,
+      "request_s": 2.14,
+      "end_to_end_latency_s": 12.14,
+      "request_id": "e67bec43-8ecb-4d25-a51a-0e5d3b8fd79e",
+      "duration_ms": 10000,
+      "text": "Transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢啦。Digitise咧就系由纸仔变成数字。"
+    },
+    {
+      "index": 7,
+      "start_s": 70.0,
+      "end_s": 80.0,
+      "audio_s": 10.0,
+      "request_s": 2.15,
+      "end_to_end_latency_s": 12.15,
+      "request_id": "3e5d3657-33f5-480d-9460-ad6a2e8db289",
+      "duration_ms": 10000,
+      "text": "系呢个系第一步，第二步咧，我哋叫做digitalisation咧。譬如话你而家有social media啦，你成个社会大家连。"
+    },
+    {
+      "index": 8,
+      "start_s": 80.0,
+      "end_s": 90.0,
+      "audio_s": 10.0,
+      "request_s": 2.382,
+      "end_to_end_latency_s": 12.382,
+      "request_id": "6efad925-2022-4e8d-9371-f3a8040f42d3",
+      "duration_ms": 10000,
+      "text": "阿媽啊，或者阿婆啊，都會識得去用個QR code scan嘅。咁呢個係個digitisation，但係transformation咧就係究竟你依間公司。"
+    },
+    {
+      "index": 9,
+      "start_s": 90.0,
+      "end_s": 100.0,
+      "audio_s": 10.0,
+      "request_s": 2.147,
+      "end_to_end_latency_s": 12.147,
+      "request_id": "ed8d185b-dea8-42ed-a804-d72f7fea0fa6",
+      "duration_ms": 10000,
+      "text": "点样做生意先？嗯，哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后会。"
+    },
+    {
+      "index": 10,
+      "start_s": 100.0,
+      "end_s": 110.0,
+      "audio_s": 10.0,
+      "request_s": 3.456,
+      "end_to_end_latency_s": 13.456,
+      "request_id": "1369c67a-f470-480d-8f69-59bd37613c31",
+      "duration_ms": 10000,
+      "text": "生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘅嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业。"
+    },
+    {
+      "index": 11,
+      "start_s": 110.0,
+      "end_s": 120.0,
+      "audio_s": 10.0,
+      "request_s": 1.946,
+      "end_to_end_latency_s": 11.946,
+      "request_id": "02da8647-ff0c-4c6c-92fb-82a8e91d4c76",
+      "duration_ms": 10000,
+      "text": "价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。"
+    }
+  ],
+  "latency": {
+    "request_s": [
+      2.234,
+      2.354,
+      2.355,
+      2.354,
+      2.354,
+      2.261,
+      2.14,
+      2.15,
+      2.382,
+      2.147,
+      3.456,
+      1.946
+    ],
+    "total_s": 28.142,
+    "audio_s": 120.0,
+    "per_chunk_end_to_end_s": [
+      12.234,
+      12.354,
+      12.355,
+      12.354,
+      12.354,
+      12.261,
+      12.14,
+      12.15,
+      12.382,
+      12.147,
+      13.456,
+      11.946
+    ],
+    "note": "Non-streaming: each request returns only after the full chunk is uploaded. End-to-end latency for a live chunk = chunk collection time + request time. No first-interim latency or partial revisions (API has no streaming)."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "chunks": 12,
+    "requests": 12,
+    "api_duration_ms_total": 120000,
+    "billed_seconds": 120,
+    "cost_cny_promo": 0.013,
+    "cost_cny_list": 0.026,
+    "price_promo_cny_per_hour": 0.39,
+    "price_list_cny_per_hour": 0.78,
+    "cost_per_hour_cny_promo": 0.39
+  },
+  "raw_response": [
+    {
+      "status": 200,
+      "body": {
+        "request_id": "ed2f4c3d-89ba-499d-bbed-fec7f799e757",
+        "text": "其实可以令到佢哋做得更好更快，同埋个客又能够用AI competitor又能够用AI咁，我哋点解仲要收你钱？我哋有咩价？",
+        "duration_ms": 10000
+      },
+      "request_s": 2.234
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "f02209f1-348a-4bb7-b5fa-409f2273a5e9",
+        "text": "值咧，咁其实我哋嘅价值就喺我哋每一个员工嘅脑里面，点样喺个流程里面去将我哋叫tacit knowledge呢啲in your head嘅knowledge我去留。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.354
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "f5c7ef2b-7e29-492f-b06a-2f162fc6f4bc",
+        "text": "就distilled咗佢哋啲knowledge喺度。呢个而家我觉得系大部分嘅公司仲未breakthrough到。Freida嘅分享咧，令到我谂嗱，如果",
+        "duration_ms": 10000
+      },
+      "request_s": 2.355
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "e7081c06-06b4-42ec-9dc4-bf2f3c540762",
+        "text": "有一间公司去请Frida啦，就系依一个首席数码官啦。佢令我谂起咧，我间gym room，我去过唔同年代嘅gym，初初咧就系你手写可能要。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.354
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "f9550742-4839-4131-a36a-fe7738e0dcf4",
+        "text": "去啦，跟住就进化到do卡啦。最近咧系人面识别嘅，咁如果一个首席数码官系咪就系由个do卡变人面识别入去，去推动？",
+        "duration_ms": 10000
+      },
+      "request_s": 2.354
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "d83b4d19-bb16-4aad-ae61-9e6d8555850d",
+        "text": "呢件事就希望咧，collect到个客嘅data，即系首席数码官就系当中嘅推动呢个改变嘅人嚟啊！你头先描述嗰样嘢咧，系我哋成个digital。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.261
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "e67bec43-8ecb-4d25-a51a-0e5d3b8fd79e",
+        "text": "Transformation嘅一个部分，佢可能系一个表面俾人接触到嘅部分。我应该讲三样嘢啦。Digitise咧就系由纸仔变成数字。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.14
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3e5d3657-33f5-480d-9460-ad6a2e8db289",
+        "text": "系呢个系第一步，第二步咧，我哋叫做digitalisation咧。譬如话你而家有social media啦，你成个社会大家连。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.15
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "6efad925-2022-4e8d-9371-f3a8040f42d3",
+        "text": "阿媽啊，或者阿婆啊，都會識得去用個QR code scan嘅。咁呢個係個digitisation，但係transformation咧就係究竟你依間公司。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.382
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "ed8d185b-dea8-42ed-a804-d72f7fea0fa6",
+        "text": "点样做生意先？嗯，哦，其实系个business model要改变，系要用digital嘅方法去做生意。即系做咗呢啲嘅行为之后会。",
+        "duration_ms": 10000
+      },
+      "request_s": 2.147
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "1369c67a-f470-480d-8f69-59bd37613c31",
+        "text": "生到个商业价值咧，有咗ROI咧，呢个就系你所做紧嘅嘢。系咦？转头翻嚟咧，我哋就会请Frida公开究竟做咗呢啲嘢之后点样产生商业。",
+        "duration_ms": 10000
+      },
+      "request_s": 3.456
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "02da8647-ff0c-4c6c-92fb-82a8e91d4c76",
+        "text": "价值，佢嘅成功案例系点咧？转头翻嚟继续职场发挥。",
+        "duration_ms": 10000
+      },
+      "request_s": 1.946
+    }
+  ],
+  "error": null,
+  "provider_id": "deepseek_asr_10s",
+  "registry_model_ids": [
+    "deepseek-asr (POST https://api.deepseek.com/v1/tools/asr)"
+  ],
+  "run_at_utc": "2026-12-19T07:45:53.901740+00:00",
+  "wall_s": 28.153,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/rthk1_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

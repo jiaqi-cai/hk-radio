@@ -1,0 +1,117 @@
+{
+  "provider": "local_sensevoice",
+  "model": "sensevoice-small-yue-int8-2025-09-09",
+  "clip": "rthk1_120s",
+  "mode": "vad_segmented_offline",
+  "raw_text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETITOR 又能夠用 A I 咁我哋點解仲要收你錢 我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEDGE 呢啲 IN YOUR HEAD嘅 KNWLEDGE 我去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系 大部分嘅公司仲未 BREAK FROUD 嗯 FOIDA 嘅分向咧令到我諗嗱如果有一間公司去請 FRIDA 啦就係以一個首席數碼官啦 佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GRYAM 初初咧就係你手勢可能要入去啦跟住就進化到嘟卡T 啦最近呢系人面識別嘅 嗯咁如果一個首席數碼官系咪就係由個 DOT 卡變人面識別入去去推動呢件事就希望咧 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅人啊 你頭先描述樣嘢呢系我哋成個 DIGITAL TRANSFORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢咧 DIGITE 咧就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家 有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅咁呢個繫個 DIGITIZATION 但系 TRANSFORMATION 咧就係究竟你呢間公司點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值啦其 R O I 咧呢個就係你所做緊嘢嘢嗨咦轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後 點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮",
+  "normalized_text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETITOR 又能夠用 A I 咁我哋點解仲要收你錢 我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEDGE 呢啲 IN YOUR HEAD嘅 KNWLEDGE 我去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系 大部分嘅公司仲未 BREAK FROUD 嗯 FOIDA 嘅分向咧令到我諗嗱如果有一間公司去請 FRIDA 啦就係以一個首席數碼官啦 佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GRYAM 初初咧就係你手勢可能要入去啦跟住就進化到嘟卡T 啦最近呢系人面識別嘅 嗯咁如果一個首席數碼官系咪就係由個 DOT 卡變人面識別入去去推動呢件事就希望咧 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅人啊 你頭先描述樣嘢呢系我哋成個 DIGITAL TRANSFORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢咧 DIGITE 咧就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家 有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅咁呢個繫個 DIGITIZATION 但系 TRANSFORMATION 咧就係究竟你呢間公司點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值啦其 R O I 咧呢個就係你所做緊嘢嘢嗨咦轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後 點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.06,
+      "end_s": 9.12,
+      "audio_s": 9.06,
+      "decode_ms": 118.2,
+      "text": "其實可以令到佢哋做得更好更快同埋個客又能夠用 A I COMPETITOR 又能夠用 A I 咁我哋點解仲要收你錢"
+    },
+    {
+      "index": 1,
+      "start_s": 9.31,
+      "end_s": 23.97,
+      "audio_s": 14.66,
+      "decode_ms": 159.2,
+      "text": "我哋有咩價值咧咁其實我哋嘅價值就喺我哋每一個員工嘅腦裏面點樣喺個流程裏面去將我哋叫 TESET KNOWLEDGE 呢啲 IN YOUR HEAD嘅 KNWLEDGE 我去要留低咁丟咗佢哋啲 KNOWLEDGE 喺度呢個而家我覺得系"
+    },
+    {
+      "index": 2,
+      "start_s": 24.03,
+      "end_s": 34.88,
+      "audio_s": 10.85,
+      "decode_ms": 119.2,
+      "text": "大部分嘅公司仲未 BREAK FROUD 嗯 FOIDA 嘅分向咧令到我諗嗱如果有一間公司去請 FRIDA 啦就係以一個首席數碼官啦"
+    },
+    {
+      "index": 3,
+      "start_s": 35.1,
+      "end_s": 44.26,
+      "audio_s": 9.15,
+      "decode_ms": 106.3,
+      "text": "佢令我諗起咧我間 GRYAM ROOM 我去過唔同年代嘅 GRYAM 初初咧就係你手勢可能要入去啦跟住就進化到嘟卡T 啦最近呢系人面識別嘅"
+    },
+    {
+      "index": 4,
+      "start_s": 44.22,
+      "end_s": 55.9,
+      "audio_s": 11.68,
+      "decode_ms": 126.7,
+      "text": "嗯咁如果一個首席數碼官系咪就係由個 DOT 卡變人面識別入去去推動呢件事就希望咧 COLLECT 到個客嘅 DATA 即系首席數碼官就係當中嘅推動呢個改變嘅人啊"
+    },
+    {
+      "index": 5,
+      "start_s": 55.87,
+      "end_s": 66.08,
+      "audio_s": 10.21,
+      "decode_ms": 112.9,
+      "text": "你頭先描述樣嘢呢系我哋成個 DIGITAL TRANSFORMATION 嘅一個部分佢可能系一個表面俾人接觸到嘅部分我應該講三樣嘢咧"
+    },
+    {
+      "index": 6,
+      "start_s": 66.08,
+      "end_s": 75.94,
+      "audio_s": 9.86,
+      "decode_ms": 109.2,
+      "text": "DIGITE 咧就係由紙仔變成數字詞系呢個系第一步第二步咧我哋叫做 DIGITAL LIZATION 咧譬如話你而家"
+    },
+    {
+      "index": 7,
+      "start_s": 76.16,
+      "end_s": 85.98,
+      "audio_s": 9.82,
+      "decode_ms": 108.5,
+      "text": "有 SOCIAL MEDIA 啦你成個社會大家連阿媽啊或者阿婆啊都會識得去用個 Q R CO SCAN 嘅咁呢個繫個 DIGITIZATION"
+    },
+    {
+      "index": 8,
+      "start_s": 86.46,
+      "end_s": 108.51,
+      "audio_s": 22.05,
+      "decode_ms": 242.5,
+      "text": "但系 TRANSFORMATION 咧就係究竟你呢間公司點樣做生意先嗯哦其實繫個 BUSINESS MODEL 要改變系要用 DIGITAL 嘅方法去做生意即系做咗呢啲嘅行為之後會產生到個商業價值啦其 R O I 咧呢個就係你所做緊嘢嘢嗨咦轉頭翻嚟咧我哋就會請 FRIDA 公開究竟做咗呢啲嘢之後"
+    },
+    {
+      "index": 9,
+      "start_s": 108.74,
+      "end_s": 114.11,
+      "audio_s": 5.38,
+      "decode_ms": 68.8,
+      "text": "點樣產生商業價值佢嘅成功案例系點呢轉頭翻嚟繼續職場發揮"
+    }
+  ],
+  "latency": {
+    "init_s": 0.34,
+    "decode_total_ms": 1271.5,
+    "wall_total_s": 1.89,
+    "rtf_decode": 0.0106,
+    "audio_s": 120.0
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "segments": 10
+  },
+  "raw_response": {
+    "host_cpu": "arm64",
+    "note": "Host-side reference; Android app runs the same model on device."
+  },
+  "error": null,
+  "provider_id": "local_sensevoice",
+  "registry_model_ids": [
+    "sensevoice-small-yue-int8 (2025-09-09)"
+  ],
+  "run_at_utc": "2026-12-19T07:33:36.303503+00:00",
+  "wall_s": 1.907,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/rthk1_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}

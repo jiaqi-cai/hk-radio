@@ -1,0 +1,573 @@
+{
+  "provider": "deepseek_asr_5s",
+  "model": "deepseek-asr (/v1/tools/asr)",
+  "clip": "talkonly_120s",
+  "mode": "deepseek_http_chunk5s",
+  "raw_text": "嘅嘢可能都有啲道理，又去翻去去谂下咁，又有自己嘅。 有自己嘅判斷咯，咁佢唔唔需要因為呢個係嚟自某一個。 咁你要掰晒佢嘢嘅，咁可能里边有啲逻辑系啱，有啲逻辑你都觉得唔妥嘅。系啊。 诶，呢个冇问题噶。咁同埋，我谂我谂诶。 每一件事咧，其实每一个人睇嘅角度咧，分享咧。 系有益处嘅，因为一定唔同啊！冇人会谂嘢一模一样，虽虽然你最后。 可能你啲决定都系一样嘅，但系你原来个思路系咁样唔同嘅。 誒，我諗我做網台都希望係即係多啲呢啲嘢發揮出嚟，因為如果你話主流。 咧其实都系不停copy1啲好好既定嘅嘢啫嘛，但系原来。 其实每一个既定嘅决定后边嘅嘅谂法会有唔同嘅，咁。 呢个系需要时间嘅，系需要有人肯即系料出嚟。 讲嘅，即系你冇冇话当话题先啦，即系起码你。 诶，一个starting point去睇件事，嗯，即系有件事先有得睇噶嘛。 系咯，同埋你我我如果咁咪阿姨望有嗰个case咧，我就唔。 我我求诶诶节目开场啊，方卓文我我都话我就唔能够。 comment佢關係嗰啲嘢，因為其實佢嘅資料我我唔多，我唔覺得。 多到我可以多嘴啊！不过咧，我喺度想讲就系佢已经。 證明咗一樣嘢，就係如果你有個誒另外一個性取向。 你可能都迫于无奈喺呢个而家嘅社会架构底下咧，你结婚生。 可能系作为对譬如诶亲人嘅一啲交代，或者你要。 可能啲甚至乎系掩饰身份，咁就家庭角色岗位而家出现就系一个。 矛盾啦，咁但系咧，如果我哋玩转住一个开放啲嘅社会。 即系大家对呢啲嘢唔系咁紧张，冇咁多偏见或者唔会俾人。 指手指手画脚，系诶，好似俾蛙卵咁讲。诶，标签啊！",
+  "normalized_text": "嘅嘢可能都有啲道理，又去翻去去諗下咁，又有自己嘅。 有自己嘅判斷咯，咁佢唔唔需要因為呢個係嚟自某一個。 咁你要掰曬佢嘢嘅，咁可能裏邊有啲邏輯系啱，有啲邏輯你都覺得唔妥嘅。系啊。 誒，呢個冇問題噶。咁同埋，我諗我諗誒。 每一件事咧，其實每一個人睇嘅角度咧，分享咧。 繫有益處嘅，因為一定唔同啊！冇人會諗嘢一模一樣，雖雖然你最後。 可能你啲決定都系一樣嘅，但系你原來個思路系咁樣唔同嘅。 誒，我諗我做網台都希望係即係多啲呢啲嘢發揮出嚟，因為如果你話主流。 咧其實都系不停copy1啲好好既定嘅嘢啫嘛，但系原來。 其實每一個既定嘅決定後邊嘅嘅諗法會有唔同嘅，咁。 呢個系需要時間嘅，系需要有人肯即系料出嚟。 講嘅，即系你冇冇話當話題先啦，即系起碼你。 誒，一個starting point去睇件事，嗯，即繫有件事先有得睇噶嘛。 系咯，同埋你我我如果咁咪阿姨望有嗰個case咧，我就唔。 我我求誒誒節目開場啊，方卓文我我都話我就唔能夠。 comment佢關係嗰啲嘢，因為其實佢嘅資料我我唔多，我唔覺得。 多到我可以多嘴啊！不過咧，我喺度想講就係佢已經。 證明咗一樣嘢，就係如果你有個誒另外一個性取向。 你可能都迫於無奈喺呢個而家嘅社會架構底下咧，你結婚生。 可能系作為對譬如誒親人嘅一啲交代，或者你要。 可能啲甚至乎系掩飾身份，咁就家庭角色崗位而家出現就係一個。 矛盾啦，咁但系咧，如果我哋玩轉住一個開放啲嘅社會。 即系大家對呢啲嘢唔系咁緊張，冇咁多偏見或者唔會俾人。 指手指手畫腳，系誒，好似俾蛙卵咁講。誒，標籤啊！",
+  "segments": [
+    {
+      "index": 0,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "audio_s": 5.0,
+      "request_s": 1.724,
+      "end_to_end_latency_s": 6.724,
+      "request_id": "b9cdc3cc-e543-45c0-a74b-9e013e230bd0",
+      "duration_ms": 5000,
+      "text": "嘅嘢可能都有啲道理，又去翻去去谂下咁，又有自己嘅。"
+    },
+    {
+      "index": 1,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "audio_s": 5.0,
+      "request_s": 1.844,
+      "end_to_end_latency_s": 6.844,
+      "request_id": "317bc1d6-89b2-40b8-9d4d-2140a9f712e5",
+      "duration_ms": 5000,
+      "text": "有自己嘅判斷咯，咁佢唔唔需要因為呢個係嚟自某一個。"
+    },
+    {
+      "index": 2,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "audio_s": 5.0,
+      "request_s": 1.96,
+      "end_to_end_latency_s": 6.96,
+      "request_id": "93da55d5-682d-4564-b8a3-06cc95128e7e",
+      "duration_ms": 5000,
+      "text": "咁你要掰晒佢嘢嘅，咁可能里边有啲逻辑系啱，有啲逻辑你都觉得唔妥嘅。系啊。"
+    },
+    {
+      "index": 3,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "audio_s": 5.0,
+      "request_s": 1.761,
+      "end_to_end_latency_s": 6.761,
+      "request_id": "25e09b10-32ae-43ff-a5ff-74f0edde0a93",
+      "duration_ms": 5000,
+      "text": "诶，呢个冇问题噶。咁同埋，我谂我谂诶。"
+    },
+    {
+      "index": 4,
+      "start_s": 20.0,
+      "end_s": 25.0,
+      "audio_s": 5.0,
+      "request_s": 7.132,
+      "end_to_end_latency_s": 12.132,
+      "request_id": "372dc2df-a8ac-4014-af31-2554daadc75a",
+      "duration_ms": 5000,
+      "text": "每一件事咧，其实每一个人睇嘅角度咧，分享咧。"
+    },
+    {
+      "index": 5,
+      "start_s": 25.0,
+      "end_s": 30.0,
+      "audio_s": 5.0,
+      "request_s": 1.842,
+      "end_to_end_latency_s": 6.842,
+      "request_id": "964fcd28-a679-41d2-a117-bda13ae6f077",
+      "duration_ms": 5000,
+      "text": "系有益处嘅，因为一定唔同啊！冇人会谂嘢一模一样，虽虽然你最后。"
+    },
+    {
+      "index": 6,
+      "start_s": 30.0,
+      "end_s": 35.0,
+      "audio_s": 5.0,
+      "request_s": 1.843,
+      "end_to_end_latency_s": 6.843,
+      "request_id": "db8e1854-254d-45ae-92be-75e040672a64",
+      "duration_ms": 5000,
+      "text": "可能你啲决定都系一样嘅，但系你原来个思路系咁样唔同嘅。"
+    },
+    {
+      "index": 7,
+      "start_s": 35.0,
+      "end_s": 40.0,
+      "audio_s": 5.0,
+      "request_s": 1.945,
+      "end_to_end_latency_s": 6.945,
+      "request_id": "7036fb5a-674c-49f6-92fe-c611cd7ec02f",
+      "duration_ms": 5000,
+      "text": "誒，我諗我做網台都希望係即係多啲呢啲嘢發揮出嚟，因為如果你話主流。"
+    },
+    {
+      "index": 8,
+      "start_s": 40.0,
+      "end_s": 45.0,
+      "audio_s": 5.0,
+      "request_s": 3.997,
+      "end_to_end_latency_s": 8.997,
+      "request_id": "3938ee35-064b-429a-9c63-0eafcccd45ec",
+      "duration_ms": 5000,
+      "text": "咧其实都系不停copy1啲好好既定嘅嘢啫嘛，但系原来。"
+    },
+    {
+      "index": 9,
+      "start_s": 45.0,
+      "end_s": 50.0,
+      "audio_s": 5.0,
+      "request_s": 1.947,
+      "end_to_end_latency_s": 6.947,
+      "request_id": "3d02c5fd-37c1-4621-aace-0a1729d3fee1",
+      "duration_ms": 5000,
+      "text": "其实每一个既定嘅决定后边嘅嘅谂法会有唔同嘅，咁。"
+    },
+    {
+      "index": 10,
+      "start_s": 50.0,
+      "end_s": 55.0,
+      "audio_s": 5.0,
+      "request_s": 1.734,
+      "end_to_end_latency_s": 6.734,
+      "request_id": "3ddacdfe-0f53-46c5-b8bb-8169d16ee9f9",
+      "duration_ms": 5000,
+      "text": "呢个系需要时间嘅，系需要有人肯即系料出嚟。"
+    },
+    {
+      "index": 11,
+      "start_s": 55.0,
+      "end_s": 60.0,
+      "audio_s": 5.0,
+      "request_s": 1.844,
+      "end_to_end_latency_s": 6.844,
+      "request_id": "3cdbf384-2d59-452f-8cf1-e7875295c0a2",
+      "duration_ms": 5000,
+      "text": "讲嘅，即系你冇冇话当话题先啦，即系起码你。"
+    },
+    {
+      "index": 12,
+      "start_s": 60.0,
+      "end_s": 65.0,
+      "audio_s": 5.0,
+      "request_s": 1.74,
+      "end_to_end_latency_s": 6.74,
+      "request_id": "a50c1f7c-c89e-4d48-b839-33d3c1e78122",
+      "duration_ms": 5000,
+      "text": "诶，一个starting point去睇件事，嗯，即系有件事先有得睇噶嘛。"
+    },
+    {
+      "index": 13,
+      "start_s": 65.0,
+      "end_s": 70.0,
+      "audio_s": 5.0,
+      "request_s": 1.741,
+      "end_to_end_latency_s": 6.741,
+      "request_id": "e02d587f-4f60-4fe3-a522-4639fcd24b43",
+      "duration_ms": 5000,
+      "text": "系咯，同埋你我我如果咁咪阿姨望有嗰个case咧，我就唔。"
+    },
+    {
+      "index": 14,
+      "start_s": 70.0,
+      "end_s": 75.0,
+      "audio_s": 5.0,
+      "request_s": 1.844,
+      "end_to_end_latency_s": 6.844,
+      "request_id": "bcab5e88-08da-40c1-84c2-480945936e6d",
+      "duration_ms": 5000,
+      "text": "我我求诶诶节目开场啊，方卓文我我都话我就唔能够。"
+    },
+    {
+      "index": 15,
+      "start_s": 75.0,
+      "end_s": 80.0,
+      "audio_s": 5.0,
+      "request_s": 1.943,
+      "end_to_end_latency_s": 6.943,
+      "request_id": "21b67962-221d-498c-bc77-d43ba181f9ea",
+      "duration_ms": 5000,
+      "text": "comment佢關係嗰啲嘢，因為其實佢嘅資料我我唔多，我唔覺得。"
+    },
+    {
+      "index": 16,
+      "start_s": 80.0,
+      "end_s": 85.0,
+      "audio_s": 5.0,
+      "request_s": 1.843,
+      "end_to_end_latency_s": 6.843,
+      "request_id": "9a142fbf-cb13-417b-9cfc-bba75156ead8",
+      "duration_ms": 5000,
+      "text": "多到我可以多嘴啊！不过咧，我喺度想讲就系佢已经。"
+    },
+    {
+      "index": 17,
+      "start_s": 85.0,
+      "end_s": 90.0,
+      "audio_s": 5.0,
+      "request_s": 1.742,
+      "end_to_end_latency_s": 6.742,
+      "request_id": "bf2a93f2-7842-4024-9629-79bd66b1cafa",
+      "duration_ms": 5000,
+      "text": "證明咗一樣嘢，就係如果你有個誒另外一個性取向。"
+    },
+    {
+      "index": 18,
+      "start_s": 90.0,
+      "end_s": 95.0,
+      "audio_s": 5.0,
+      "request_s": 1.842,
+      "end_to_end_latency_s": 6.842,
+      "request_id": "684417ea-bce2-476e-96e8-fe44dca4c94b",
+      "duration_ms": 5000,
+      "text": "你可能都迫于无奈喺呢个而家嘅社会架构底下咧，你结婚生。"
+    },
+    {
+      "index": 19,
+      "start_s": 95.0,
+      "end_s": 100.0,
+      "audio_s": 5.0,
+      "request_s": 1.669,
+      "end_to_end_latency_s": 6.669,
+      "request_id": "b86b9c90-dc78-4095-84d4-2bf8a97fa308",
+      "duration_ms": 5000,
+      "text": "可能系作为对譬如诶亲人嘅一啲交代，或者你要。"
+    },
+    {
+      "index": 20,
+      "start_s": 100.0,
+      "end_s": 105.0,
+      "audio_s": 5.0,
+      "request_s": 1.914,
+      "end_to_end_latency_s": 6.914,
+      "request_id": "94d3bc3c-1df2-48c4-94d2-25a7c698c049",
+      "duration_ms": 5000,
+      "text": "可能啲甚至乎系掩饰身份，咁就家庭角色岗位而家出现就系一个。"
+    },
+    {
+      "index": 21,
+      "start_s": 105.0,
+      "end_s": 110.0,
+      "audio_s": 5.0,
+      "request_s": 3.836,
+      "end_to_end_latency_s": 8.836,
+      "request_id": "6bfe92c9-d78e-4713-89bc-7af9db5cf664",
+      "duration_ms": 5000,
+      "text": "矛盾啦，咁但系咧，如果我哋玩转住一个开放啲嘅社会。"
+    },
+    {
+      "index": 22,
+      "start_s": 110.0,
+      "end_s": 115.0,
+      "audio_s": 5.0,
+      "request_s": 4.149,
+      "end_to_end_latency_s": 9.149,
+      "request_id": "3a100e2e-372c-4b6e-8cf8-ee359fadf1f0",
+      "duration_ms": 5000,
+      "text": "即系大家对呢啲嘢唔系咁紧张，冇咁多偏见或者唔会俾人。"
+    },
+    {
+      "index": 23,
+      "start_s": 115.0,
+      "end_s": 120.0,
+      "audio_s": 5.0,
+      "request_s": 1.843,
+      "end_to_end_latency_s": 6.843,
+      "request_id": "98c50800-16a8-49af-ae01-8248f1c3d335",
+      "duration_ms": 5000,
+      "text": "指手指手画脚，系诶，好似俾蛙卵咁讲。诶，标签啊！"
+    }
+  ],
+  "latency": {
+    "request_s": [
+      1.724,
+      1.844,
+      1.96,
+      1.761,
+      7.132,
+      1.842,
+      1.843,
+      1.945,
+      3.997,
+      1.947,
+      1.734,
+      1.844,
+      1.74,
+      1.741,
+      1.844,
+      1.943,
+      1.843,
+      1.742,
+      1.842,
+      1.669,
+      1.914,
+      3.836,
+      4.149,
+      1.843
+    ],
+    "total_s": 55.692,
+    "audio_s": 120.0,
+    "per_chunk_end_to_end_s": [
+      6.724,
+      6.844,
+      6.96,
+      6.761,
+      12.132,
+      6.842,
+      6.843,
+      6.945,
+      8.997,
+      6.947,
+      6.734,
+      6.844,
+      6.74,
+      6.741,
+      6.844,
+      6.943,
+      6.843,
+      6.742,
+      6.842,
+      6.669,
+      6.914,
+      8.836,
+      9.149,
+      6.843
+    ],
+    "note": "Non-streaming: each request returns only after the full chunk is uploaded. End-to-end latency for a live chunk = chunk collection time + request time. No first-interim latency or partial revisions (API has no streaming)."
+  },
+  "usage": {
+    "audio_seconds": 120.0,
+    "chunks": 24,
+    "requests": 24,
+    "api_duration_ms_total": 120000,
+    "billed_seconds": 120,
+    "cost_cny_promo": 0.013,
+    "cost_cny_list": 0.026,
+    "price_promo_cny_per_hour": 0.39,
+    "price_list_cny_per_hour": 0.78,
+    "cost_per_hour_cny_promo": 0.39
+  },
+  "raw_response": [
+    {
+      "status": 200,
+      "body": {
+        "request_id": "b9cdc3cc-e543-45c0-a74b-9e013e230bd0",
+        "text": "嘅嘢可能都有啲道理，又去翻去去谂下咁，又有自己嘅。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.724
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "317bc1d6-89b2-40b8-9d4d-2140a9f712e5",
+        "text": "有自己嘅判斷咯，咁佢唔唔需要因為呢個係嚟自某一個。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.844
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "93da55d5-682d-4564-b8a3-06cc95128e7e",
+        "text": "咁你要掰晒佢嘢嘅，咁可能里边有啲逻辑系啱，有啲逻辑你都觉得唔妥嘅。系啊。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.96
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "25e09b10-32ae-43ff-a5ff-74f0edde0a93",
+        "text": "诶，呢个冇问题噶。咁同埋，我谂我谂诶。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.761
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "372dc2df-a8ac-4014-af31-2554daadc75a",
+        "text": "每一件事咧，其实每一个人睇嘅角度咧，分享咧。",
+        "duration_ms": 5000
+      },
+      "request_s": 7.132
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "964fcd28-a679-41d2-a117-bda13ae6f077",
+        "text": "系有益处嘅，因为一定唔同啊！冇人会谂嘢一模一样，虽虽然你最后。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.842
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "db8e1854-254d-45ae-92be-75e040672a64",
+        "text": "可能你啲决定都系一样嘅，但系你原来个思路系咁样唔同嘅。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.843
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "7036fb5a-674c-49f6-92fe-c611cd7ec02f",
+        "text": "誒，我諗我做網台都希望係即係多啲呢啲嘢發揮出嚟，因為如果你話主流。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.945
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3938ee35-064b-429a-9c63-0eafcccd45ec",
+        "text": "咧其实都系不停copy1啲好好既定嘅嘢啫嘛，但系原来。",
+        "duration_ms": 5000
+      },
+      "request_s": 3.997
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3d02c5fd-37c1-4621-aace-0a1729d3fee1",
+        "text": "其实每一个既定嘅决定后边嘅嘅谂法会有唔同嘅，咁。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.947
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3ddacdfe-0f53-46c5-b8bb-8169d16ee9f9",
+        "text": "呢个系需要时间嘅，系需要有人肯即系料出嚟。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.734
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3cdbf384-2d59-452f-8cf1-e7875295c0a2",
+        "text": "讲嘅，即系你冇冇话当话题先啦，即系起码你。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.844
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "a50c1f7c-c89e-4d48-b839-33d3c1e78122",
+        "text": "诶，一个starting point去睇件事，嗯，即系有件事先有得睇噶嘛。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.74
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "e02d587f-4f60-4fe3-a522-4639fcd24b43",
+        "text": "系咯，同埋你我我如果咁咪阿姨望有嗰个case咧，我就唔。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.741
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "bcab5e88-08da-40c1-84c2-480945936e6d",
+        "text": "我我求诶诶节目开场啊，方卓文我我都话我就唔能够。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.844
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "21b67962-221d-498c-bc77-d43ba181f9ea",
+        "text": "comment佢關係嗰啲嘢，因為其實佢嘅資料我我唔多，我唔覺得。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.943
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "9a142fbf-cb13-417b-9cfc-bba75156ead8",
+        "text": "多到我可以多嘴啊！不过咧，我喺度想讲就系佢已经。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.843
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "bf2a93f2-7842-4024-9629-79bd66b1cafa",
+        "text": "證明咗一樣嘢，就係如果你有個誒另外一個性取向。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.742
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "684417ea-bce2-476e-96e8-fe44dca4c94b",
+        "text": "你可能都迫于无奈喺呢个而家嘅社会架构底下咧，你结婚生。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.842
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "b86b9c90-dc78-4095-84d4-2bf8a97fa308",
+        "text": "可能系作为对譬如诶亲人嘅一啲交代，或者你要。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.669
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "94d3bc3c-1df2-48c4-94d2-25a7c698c049",
+        "text": "可能啲甚至乎系掩饰身份，咁就家庭角色岗位而家出现就系一个。",
+        "duration_ms": 5000
+      },
+      "request_s": 1.914
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "6bfe92c9-d78e-4713-89bc-7af9db5cf664",
+        "text": "矛盾啦，咁但系咧，如果我哋玩转住一个开放啲嘅社会。",
+        "duration_ms": 5000
+      },
+      "request_s": 3.836
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "3a100e2e-372c-4b6e-8cf8-ee359fadf1f0",
+        "text": "即系大家对呢啲嘢唔系咁紧张，冇咁多偏见或者唔会俾人。",
+        "duration_ms": 5000
+      },
+      "request_s": 4.149
+    },
+    {
+      "status": 200,
+      "body": {
+        "request_id": "98c50800-16a8-49af-ae01-8248f1c3d335",
+        "text": "指手指手画脚，系诶，好似俾蛙卵咁讲。诶，标签啊！",
+        "duration_ms": 5000
+      },
+      "request_s": 1.843
+    }
+  ],
+  "error": null,
+  "provider_id": "deepseek_asr_5s",
+  "registry_model_ids": [
+    "deepseek-asr (POST https://api.deepseek.com/v1/tools/asr)"
+  ],
+  "run_at_utc": "2026-12-19T07:45:25.741573+00:00",
+  "wall_s": 55.702,
+  "clip_path": "/Users/jiaqi/Developer/Default Project/hk-radio/tools/asr-benchmark/captured/talkonly_120s.wav",
+  "metrics": {
+    "status": "skipped_reference_not_verified",
+    "note": "CER/WER require a human-verified reference transcript."
+  }
+}
